@@ -18,7 +18,7 @@ Version and release notes for every build are on the [Releases](https://github.c
 ## Install
 
 > **Updating from an older version?** This version is signed with a new key, so Android can't install it over the old app ("App not installed").
-> First open your projects in the old app and tap **Save** so they are in the game folder (or use **Account › Cloud backup**). Then uninstall the old app and install this one. Your mods in `Download/granemozione` stay where they are; open them again from **Home › Game folder**.
+> First open your projects in the old app and tap **Save** so they are in the game folder (or keep a copy with **Ship › Save ZIP**). Then uninstall the old app and install this one. Your mods in `Download/granemozione` stay where they are; open them again from **Home › Game folder**.
 
 1. Open the APK on your Android phone (Android 10 or newer).
 2. If Android asks, allow installing apps from your browser or file manager.
@@ -31,7 +31,7 @@ Version and release notes for every build are on the [Releases](https://github.c
 - Map spawns, objects, lights and scripts
 - Checks your mod against the game's rules before you install it
 - Installs straight into the game's mod folder, or saves a zip
-- Publishes to granemozione.online and shows when moderators approve it
+- Publishes to granemozione.online with a download link (MediaFire, Google Drive, MEGA…) and shows when moderators approve it
 - Opens community mods from the website as new projects
 - Convert cars and maps from other games: 3D model, textures, physics, lights and engine sounds, with damage parts and blurred wheels left out (GE Converter, also in the app)
 
