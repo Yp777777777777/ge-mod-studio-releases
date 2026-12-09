@@ -28,6 +28,9 @@ Version and release notes for every build are on the [Releases](https://github.c
 
 - Every `data.ini` setting for cars and maps, with the official guide's help next to each field
 - Power and torque curves, gears, aero, lights, wheels
+- Motorcycles, scooters and three-wheelers (tuk-tuk, trikes) with ready presets
+- Custom gauge clusters, with ready-made examples such as a phone-projection (Android Auto style) car screen
+- Copy any setting, part or file from another car
 - Map spawns, objects, lights and scripts
 - Checks your mod against the game's rules before you install it
 - Installs straight into the game's mod folder, or saves a zip
